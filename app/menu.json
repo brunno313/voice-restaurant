@@ -1,0 +1,10 @@
+{
+  "currency": "BRL",
+  "items": [
+    {"sku": "PZ-MG", "name": "Pizza Margherita", "price": 39.9},
+    {"sku": "PZ-PEP", "name": "Pizza Pepperoni", "price": 44.9},
+    {"sku": "LA-BOL", "name": "Lasanha à Bolonhesa", "price": 35.0},
+    {"sku": "RF-COCA", "name": "Refrigerante Lata", "price": 7.0},
+    {"sku": "SD-BRIG", "name": "Brigadeiro (6 un)", "price": 12.0}
+  ]
+}

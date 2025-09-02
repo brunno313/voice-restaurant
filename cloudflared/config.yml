@@ -1,0 +1,9 @@
+tunnel: voice-restaurant-tunnel
+credentials-file: /etc/cloudflared/voice-restaurant-tunnel.json
+
+ingress:
+  - hostname: vr-api.brunosantana.dev
+    service: http://api:8000
+  - hostname: vr-ws.brunosantana.dev
+    service: http://api:8000
+  - service: http_status:404
